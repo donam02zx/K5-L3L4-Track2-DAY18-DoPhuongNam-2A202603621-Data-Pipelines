@@ -6,7 +6,7 @@
 - MSSV: 2A202603621
 - Lớp: H201
 - Repo bài nộp: https://github.com/donam02zx/K5-L3L4-Track2-DAY18-DoPhuongNam-2A202603621-Data-Pipelines
-- Commit được nộp: `2f1f6f7` (code + log); [TỰ ĐIỀN: hash commit cuối cùng có báo cáo]
+- Commit được nộp: commit cuối cùng trên nhánh `main` — code + log tại `2f1f6f7`, báo cáo tại `37f4f20`
 - Môi trường: Python 3.14.6, pytest 8.4.2, Windows 11 Home
 
 ## 2. Tóm tắt cách làm
